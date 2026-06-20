@@ -1,0 +1,20 @@
+services:
+
+  postgres:
+    image: postgres:16
+    container_name: ai-postgres
+
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: ai_knowledge_hub
+
+    ports:
+      - "5432:5432"
+
+  redis:
+    image: redis:7
+    container_name: ai-redis
+
+    ports:
+      - "6380:6379"
