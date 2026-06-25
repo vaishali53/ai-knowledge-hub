@@ -12,3 +12,8 @@ Tech Stack:
 - OpenAI
 - Next.js
 - AWS
+
+
+
+run docker 
+docker compose up -d
